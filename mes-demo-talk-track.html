@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MES Demo Talk Track</title>
+    <script src="https://assets.meshmesh.io/system/tailwindcss-browser-4.js"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-sf-blue: #0176D3;
+            --color-sf-dark: #001E50;
+            --color-sf-light: #EBF5FE;
+            --color-sf-green: #2E844A;
+            --color-sf-red: #EA001E;
+            --color-sf-amber: #FE9339;
+            --color-sf-purple: #8B5CF6;
+            --color-sf-bg: #F4F6F9;
+            --color-sf-teal: #0D9DDA;
+        }
+        .screenshot-frame {
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin: 16px 0;
+        }
+        .screenshot-frame img {
+            width: 100%;
+            display: block;
+        }
+        .screenshot-caption {
+            background: #F8F9FA;
+            padding: 8px 14px;
+            font-size: 12px;
+            color: #706E6B;
+            border-top: 1px solid #E5E7EB;
+            text-align: center;
+        }
+        .new-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: linear-gradient(135deg, #EBF5FE, #E0F5F0);
+            color: #0D9DDA;
+            border: 1px solid #B3E5F0;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body class="bg-sf-bg text-gray-900 font-[system-ui]">
+
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-sf-dark to-sf-blue text-white py-12 px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-sm font-medium uppercase tracking-wider text-blue-200 mb-2">Demo Talk Track</div>
+            <h1 class="text-4xl font-bold mb-3">Marketing Expert System (MES)</h1>
+            <p class="text-lg text-blue-100 max-w-2xl">An interactive walkthrough guide for demonstrating the MES prototype — from intro slides through the full 12-screen interactive experience. Now with NTO-branded creative assets, Adaptive Channel nodes, and redesigned SSOT modal.</p>
+            <div class="flex gap-4 mt-6 text-sm text-blue-200">
+                <span>⏱ ~15–20 minutes</span>
+                <span>•</span>
+                <span>12 Interactive Screens</span>
+                <span>•</span>
+                <span>Salesforce Marketing Cloud</span>
+            </div>
+            <div class="flex gap-2 mt-4">
+                <span class="new-badge">✨ Updated</span>
+                <span class="bg-white/10 text-white px-2 py-0.5 rounded text-xs">Screenshots Added</span>
+                <span class="bg-white/10 text-white px-2 py-0.5 rounded text-xs">Adaptive Channel</span>
+                <span class="bg-white/10 text-white px-2 py-0.5 rounded text-xs">Creative Assets</span>
+                <span class="bg-white/10 text-white px-2 py-0.5 rounded text-xs">SSOT Redesign</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-4xl mx-auto py-10 px-8">
+
+        <!-- ============================================ -->
+        <!-- SECTION: PRE-DEMO / INTRO SLIDES             -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">0</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Opening & Context Setting</h2>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2">🎤 Intro Slide — The Problem</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Let me set the stage. Today, marketers function as <strong>process architects</strong> — they're manually building campaign branches, stitching together content variants, and managing performance in spreadsheets. Campaigns launch and then <strong>freeze</strong>. There's no in-flight optimization. Decisioning happens at the segment level, not the individual level. And reviews are quarterly, not continuous.<br><br>
+                    What if marketers could be <strong>strategic directors</strong> instead? That's exactly what the Marketing Expert System — or MES — enables."
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2">🎤 Intro Slide — What Is MES?</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "MES is an <strong>AI-powered marketing operations platform</strong> that orchestrates campaigns across a four-phase lifecycle:<br><br>
+                    First, <strong>Composition</strong> — where natural language generates fully configured campaigns with goals, segments, flows, and budgets.<br>
+                    Then <strong>Arbitration</strong> — profile-centric selection that determines the best campaign per individual.<br>
+                    Followed by <strong>Optimization</strong> — chained contextual bandits that select channels and templates with real-time flow mutations.<br>
+                    And finally, <strong>Measurement</strong> — a Campaign Source of Truth that tracks mid-flight progress and stores learnings for future campaigns.<br><br>
+                    All of this is built on Marketing on Core, using existing Campaign, Flow, Segment, and Content primitives. Available in Marketing Cloud Growth and Advanced editions."
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2">🎤 Intro Slide — Tiered Autonomy</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "A key design principle of MES is <strong>tiered autonomy</strong> — not everything is fully autonomous. We've built three tiers:<br><br>
+                    <strong>Tier 1 — Fully Autonomous</strong>: things like traffic rebalancing, content selection, send-time optimization, and channel selection. These happen automatically, no human required.<br><br>
+                    <strong>Tier 2 — Notify & Execute</strong>: the system acts, but informs you. Think content removal, budget exhaustion pausing, or frequency cap adjustments.<br><br>
+                    <strong>Tier 3 — Propose & Wait</strong>: bigger decisions like channel additions, budget reallocation, or brand changes. These require <strong>human approval</strong> before executing.<br><br>
+                    This gives marketers confidence that MES has guardrails, while still dramatically reducing manual workload."
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2">🎤 Intro Slide — The Flow</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Here's the end-to-end MES flow we'll walk through today — six steps:<br><br>
+                    <strong>1. Define Goals</strong> — set business objectives and thresholds.<br>
+                    <strong>2. MES Grounding & SSOT</strong> — set budgets, preferences for segment, brand kits, channels, content. Review the Source of Truth and agent associations.<br>
+                    <strong>3. Campaign Preview</strong> — review everything before launch, including the adaptive channel strategy.<br>
+                    <strong>4. Campaign Activated</strong> — MES takes over and begins real-time optimization.<br>
+                    <strong>5. Air Traffic Control</strong> — monitor performance through snapshots and alerts.<br>
+                    <strong>6. Optimization</strong> — optimize the next wave or apply corrections to live campaigns.<br><br>
+                    Let me show you what this looks like in practice. Meet <strong>Sam</strong> — he's a Marketing Manager at NTO, and he's about to create his first MES-powered campaign."
+                </div>
+            </div>
+
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-800">
+                <strong>💡 Transition tip:</strong> At this point, switch from the intro slides to the live Salesforce prototype. Navigate to the MES Home tab in the Marketing app.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 1: HOME WELCOME                       -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">1</div>
+                <h2 class="text-2xl font-bold text-sf-dark">MES Home — Welcome Screen</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/546b7ebf-1cf0-4e34-bf61-81e9a814396d.png" alt="Screen 1: MES Home Welcome"/>
+                <div class="screenshot-caption">Screen 1 — MES Home with welcome hero, Create Campaign CTA, and 3-step guide</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Hero banner with welcome message, "Create New Campaign" CTA, and "Get Started in 3 Easy Steps" cards (Define Goals & Budget → Ground & Assign Agents → Launch & Monitor).</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "So Sam logs in and lands on his <strong>MES homepage</strong>. This is his command center. Right away, he sees the three steps to creating a campaign — define goals and budget, ground the system with preferences and agents, then launch and monitor.<br><br>
+                    The key thing here is simplicity. MES takes what used to be a <strong>multi-week campaign build process</strong> and condenses it into a guided, AI-assisted workflow.<br><br>
+                    Let's click <strong>'Create New Campaign'</strong> and get started."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click <strong>"Create New Campaign →"</strong> button in the hero banner.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 2: EMPTY CAMPAIGN CREATION            -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">2</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Campaign Creation — Empty State</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/e5debcc6-9481-455d-b277-5ab2be7b6b76.png" alt="Screen 2: Campaign Creation Empty State"/>
+                <div class="screenshot-caption">Screen 2 — Empty campaign with pre-populated defaults: budget, snapshot interval, segment, brand kits</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Empty campaign creation page. Goals section has a dashed "Add Goal" placeholder. Below: budget slider ($190K), snapshot interval (Daily selected), segment (NTO AMER SMB Prospects — 145K contacts), NTO brand kit with logo, color swatches, and image thumbnails, and channel choices (Email, SMS selected).</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "This is the campaign creation canvas. Notice that MES has already <strong>pre-populated intelligent defaults</strong> — the budget slider, the snapshot interval set to daily, the target segment, brand kits with the NTO brand identity, and channels.<br><br>
+                    For most sections, MES has set defaults based on past campaign performance and organizational preferences. Sam can override any of these, but the system gives him a <strong>running start</strong>.<br><br>
+                    Right now though, we haven't defined any goals yet. That's the first and most important step. Let's click <strong>'Add Goal'</strong>."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click the dashed <strong>"+ Add Goal"</strong> card in the Goals section. This takes us into the goal creation flow.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 3: ADD GOALS MODAL                    -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">3</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Add Goals — Template Selection</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/99ce5e0a-b8ef-4a53-9e89-f0147bbdb139.png" alt="Screen 3: Goal Template Selection"/>
+                <div class="screenshot-caption">Screen 3 — Goal template library with Lead Generation pre-selected and live preview</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Modal overlay with 6 goal templates (Lead Generation, Brand Awareness, Customer Engagement, Product Launch, Revenue, Create Custom Goal). Lead Generation is pre-selected. Preview panel on the right shows a placeholder goal card.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "MES provides a library of <strong>goal templates</strong> — Lead Generation, Brand Awareness, Customer Engagement, Product Launch, and Revenue. These aren't just labels — each template comes with pre-built metrics, visualization types, and recommended thresholds.<br><br>
+                    Sam can also <strong>create a custom goal</strong> if none of these fit. For this demo, let's go with <strong>Lead Generation</strong> — it's already selected.<br><br>
+                    On the right, you can see the <strong>live preview</strong> panel. As Sam configures the goal, this preview updates in real-time so he always knows what he's building.<br><br>
+                    Let's click <strong>'Next'</strong> to describe this goal in detail."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click <strong>"Next"</strong> in the modal footer.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 4: DESCRIBE GOAL — EMPTY              -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">4</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Describe Goal — Empty State</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/e1b07810-827e-45ec-b48d-faac9f24de06.png" alt="Screen 4: Describe Goal Empty State"/>
+                <div class="screenshot-caption">Screen 4 — Natural language goal input with date pickers and threshold configuration</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Goal definition modal with empty text area ("Describe your goal"), date pickers, visualization toggle (on), and Performance Thresholds section with "Add Threshold" button. Preview panel on right.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "This is where the <strong>natural language magic</strong> happens. Sam doesn't need to fill out 15 form fields — he simply <strong>describes his goal in plain English</strong>.<br><br>
+                    Notice the little ✦ button in the text area — that's the Agentforce AI assist. Sam can type his goal, and the AI can help refine it, suggest metrics, and auto-populate thresholds.<br><br>
+                    Below that we have start and end dates, a visualization toggle, and the <strong>Performance Thresholds</strong> section. Thresholds are how MES knows when to alert you — when things are going great or when intervention is needed.<br><br>
+                    Let me show you what this looks like when Sam fills it in..."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click <strong>"Save"</strong> button to advance to the filled state (Screen 5).
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 5: DESCRIBE GOAL — FILLED             -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">5</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Describe Goal — Filled State + Thresholds</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/de3e4ebb-97f6-41ac-889b-bc58f727ee96.png" alt="Screen 5: Goal Filled with Thresholds"/>
+                <div class="screenshot-caption">Screen 5 — Filled goal: "Generate 50,000 Leads" with threshold configuration and AI recommendations</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Goal filled: "Generate 50,000 Leads for a budget of $50,000". Dates: Jan 1 2026 – March 31. Active threshold configured: Leads → Scale Linearly with → Budget → -10% deviation. MES Recommended thresholds shown below. Preview card updated: 50K Leads with chart and threshold detail.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Now look at this. Sam has described his goal: <strong>'Generate 50,000 Leads for a budget of $50,000.'</strong> Simple, natural language.<br><br>
+                    MES understood that and configured the entire goal — dates from January 1 to March 31, visualization on, and here's the powerful part — the <strong>Performance Threshold</strong>.<br><br>
+                    Sam has set a threshold where MES will track a rate of <strong>1 Lead per $1 spent</strong>, with a <strong>-10% allowable deviation</strong>. If the campaign falls below that rate, MES will alert him immediately.<br><br>
+                    And notice the <strong>MES Recommended thresholds</strong> below — the system is suggesting additional thresholds based on historical campaign data.<br><br>
+                    Let's save this goal."
+                </div>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-800">
+                <strong>💡 Key callout:</strong> Point to the threshold config row and the MES Recommended section — these are differentiators. No other platform offers AI-recommended performance thresholds during goal creation.
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800 mt-3">
+                <strong>👆 Action:</strong> Click <strong>"Save"</strong> in the modal footer.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 6: SINGLE GOAL ADDED                  -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">6</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Goal Saved — Back to Campaign</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/1542d6e3-0750-4904-a68e-7ebb319f066f.png" alt="Screen 6: Single Goal Added"/>
+                <div class="screenshot-caption">Screen 6 — Lead Generation goal saved with 50K target and alert threshold visible</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Campaign page now shows one Lead Generation goal card (50K, alert threshold visible) plus the dashed "Add Goal" card. Budget, snapshot interval, segment, and brand kits below.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "And just like that, Sam's first goal is saved and visible on the campaign page. You can see the <strong>Lead Generation card</strong> showing the 50K target, the description, and the alert threshold — 'Campaign falls below a rate of 1 Lead/$1 with a -10% allowable deviation.'<br><br>
+                    Sam can now add more goals by clicking the <strong>'+ Add Goal'</strong> card. In a real scenario, he'd repeat this process for Revenue, Customer Engagement, and Brand Awareness — building a <strong>multi-goal campaign</strong> in minutes.<br><br>
+                    Let's move forward and see what the campaign looks like with all goals defined."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click <strong>"Next →"</strong> to advance to the all-goals-defined view.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 7: ALL GOALS DEFINED                  -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">7</div>
+                <h2 class="text-2xl font-bold text-sf-dark">All Goals Defined + Campaign Grounding</h2>
+                <span class="new-badge">✨ Updated</span>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/bf633151-356d-4f78-a15d-4084311ba653.png" alt="Screen 7: All Goals Defined"/>
+                <div class="screenshot-caption">Screen 7 — Four strategic goals defined with alert thresholds, budget, and campaign grounding</div>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/d331eb97-61d8-45ba-a21a-262376b68c53.png" alt="Screen 7: Creative Assets and Channel Choice"/>
+                <div class="screenshot-caption">Screen 7 (scrolled) — NTO Creative Assets with channel badges, brand kit, and channel selection</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Four goal cards: Lead Generation (50K), Revenue (20% Increase), Customer Engagement (800K Users), Brand Awareness (25% Growth). Each with alert thresholds. Budget $190K, Snapshot Daily, plus Segment, NTO Brand Kit with logos and swatches, Channel Choice, and <strong>Creative Assets</strong> — four NTO-branded image cards (Fall Promo, Music Festival Offer, Adventure Launch, Gear Service Pkg) each tagged with their target channel (Email, SMS, Push, In-App).</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Now we can see the full picture. Sam has defined <strong>four strategic goals</strong>:<br><br>
+                    • <strong>Lead Generation</strong> — 50K leads under $50K budget<br>
+                    • <strong>Revenue</strong> — 20% increase, with alerts for festival growth below 10% or click-through below 15%<br>
+                    • <strong>Customer Engagement</strong> — 800K users, with alerts for returning visitors below 10%<br>
+                    • <strong>Brand Awareness</strong> — 25% growth, with alerts for impression growth below 15%<br><br>
+                    Below the goals, you can see the <strong>campaign grounding</strong> — budget set to $190K, daily snapshots, segment defined, brand kits applied, and channels selected.<br><br>
+                    And scroll down to the <strong>Content section</strong> — notice these aren't just placeholders. Each creative asset shows a real NTO image with a <strong>channel badge</strong> — Email, SMS, Push, In-App — along with the asset type and dimensions. This is how MES maps creative to channels automatically."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Scroll down to show the Content section with NTO creative assets, then click <strong>"Next →"</strong>.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 8: SSOT & AGENT REVIEW                -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">8</div>
+                <h2 class="text-2xl font-bold text-sf-dark">SSOT & Agent Review</h2>
+                <span class="new-badge">✨ Updated</span>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/ca79fa3f-ca94-487f-8626-558ee58a9b69.png" alt="Screen 8: SSOT and Agent Review"/>
+                <div class="screenshot-caption">Screen 8 — SSOT/Ground Rules with "View SSOT Details" button, agent mapping, and available agent pool</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">SSOT/Ground Rules section with "View SSOT Details" button that opens a rich modal. Agent Mapping section with MES Recommended agents (Campaign Agent, Prospecting Agent, Campaign Agent) mapped to goals. Available Agent Pool with Engagement Agent, Analytics Optimizer, Compliance Reviewer. Email preview with NTO-branded content. "Create MES Campaign" button.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Now we're at a really powerful step — the <strong>SSOT and Agent Review</strong>.<br><br>
+                    The <strong>Single Source of Truth</strong> consolidates insights from all past campaigns. Click 'View SSOT Details' to see a rich dashboard with three key sections:<br>
+                    • <strong>Top performing channel combinations by region</strong> — AMER, Europe, and APAC, each showing which channels work best with maps and engagement data<br>
+                    • <strong>High engagement windows</strong> — a 24-hour bar chart showing peak hours (9-11 AM and 7-9 PM highlighted)<br>
+                    • <strong>Top performing segments</strong> — ranked cards showing High-Intent Buyers, Loyal Repeat Customers, and other high-performing cohorts with CTR and conversion metrics<br><br>
+                    Below that is the <strong>Agent-to-Goal mapping</strong>. MES has automatically selected agents from the repository based on their fit to Sam's goals. And there's an <strong>Available Agent Pool</strong> that Sam can add from if he wants more specialized capabilities.<br><br>
+                    This is the <strong>Agentforce</strong> integration in action."
+                </div>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-800">
+                <strong>💡 Key callout:</strong> Click <strong>"View SSOT Details"</strong> to open the redesigned SSOT modal. Point out the region-based channel performance, engagement heat map, and segment ranking. This is MES's institutional memory.
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800 mt-3">
+                <strong>👆 Action:</strong> Click <strong>"Create MES Campaign"</strong>.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 9: CAMPAIGN PREVIEW                   -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">9</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Campaign Preview & Approval</h2>
+                <span class="new-badge">✨ Updated</span>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/167ec4a4-64b7-4613-8846-899d15ff4ddf.png" alt="Screen 9: Campaign Preview"/>
+                <div class="screenshot-caption">Screen 9 — Campaign preview with NTO email render, metadata grid, and Send for Approval button</div>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/24653abd-4d03-4cb7-b920-627d3b45e1fc.png" alt="Screen 9: Adaptive Channel Node"/>
+                <div class="screenshot-caption">Screen 9 (scrolled) — Adaptive Channel node with SMS and Push notification previews, AI routing logic</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Full campaign preview with: campaign header (NTO AMER Fall Campaign), metadata grid (dates, channels, population, budget, content), <strong>Start Node</strong> with rich NTO-branded email preview (Fall Into Adventure hero, product thumbnails, CTA), then the new <strong>Adaptive Channel node</strong> with SMS and Push previews, AI routing logic, and a Configuration section with assigned agents and settings.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Before launch, Sam gets a <strong>complete campaign preview</strong>. At the top — the campaign summary with all metadata. Then the <strong>Start Node</strong> shows a rich NTO-branded email — 'Fall Into Adventure' with the hero image, product thumbnails for Trail Pack, Camp Set, and Base Layer, and a 'Shop Fall Collection' CTA.<br><br>
+                    Now scroll down to see something brand new — the <strong>Adaptive Channel node</strong>. This is where MES really shows its multi-channel intelligence.<br><br>
+                    You can see four channel tabs — <strong>SMS at 35%</strong>, <strong>Push at 28%</strong>, <strong>WhatsApp at 22%</strong>, and <strong>In-App at 15%</strong>. These percentages represent the AI-predicted distribution of which channels will be most effective for this audience.<br><br>
+                    Below that, two side-by-side previews: an <strong>SMS message</strong> with personalized NTO content and a link, and a <strong>Push notification</strong> shown on a phone mockup with the fall campaign hero image. Each preview includes metadata — character count, deep links, action buttons.<br><br>
+                    And at the bottom, the <strong>AI Channel Routing Logic</strong> — four intelligent rules that govern how MES routes messages: email openers get a Push follow-up after 24 hours, SMS-preferred users get SMS as primary, app-active users get In-App messages, and if there's no engagement after 48 hours, MES escalates to WhatsApp with a personalized offer.<br><br>
+                    This is <strong>adaptive orchestration</strong>, not just a send-and-pray approach."
+                </div>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-800">
+                <strong>💡 Key callout:</strong> Scroll slowly through the Adaptive Channel node. Point out the channel percentage distribution, the SMS bubble preview, the phone Push notification mockup, and especially the AI routing rules. This is a major differentiator — no other platform visually previews the multi-channel routing strategy before launch.
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800 mt-3">
+                <strong>👆 Action:</strong> Scroll to the bottom and click <strong>"⚡ Activate Campaign"</strong>.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 10: CAMPAIGNS LIST / ATC              -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">10</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Air Traffic Control Dashboard</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/59bdc4fc-4173-4615-ad15-73c2d27c7058.png" alt="Screen 10: Air Traffic Control Dashboard"/>
+                <div class="screenshot-caption">Screen 10 — ATC dashboard with multi-line chart, snapshot timeline, and goal status cards</div>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/d1523a43-b94b-4d35-98eb-1a0cfbfcad8a.png" alt="Screen 10: ATC Key Events and Alerts"/>
+                <div class="screenshot-caption">Screen 10 (scrolled) — Key events timeline, campaign alerts, and budget utilization</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">ATC dashboard with Insights/Campaign Snapshot tabs, multi-line chart with snapshot timeline dots and event markers, goal cards (Revenue On Track, Customer Engagement At Risk, Brand Awareness On Track), key events sidebar with channel additions and RCS messaging, campaign alerts, budget overview, and campaign summary score.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "This is the <strong>Air Traffic Control dashboard</strong> — and this is where MES really differentiates.<br><br>
+                    The campaign is now live and MES is taking <strong>daily snapshots</strong>. Each dot on this timeline represents a snapshot — green means on track, red means attention needed. You can click any dot to travel back in time and see exactly what was happening on that day.<br><br>
+                    Notice the <strong>event markers</strong> on the chart — vertical lines showing exactly when MES took autonomous actions, so you can see the cause-and-effect of each optimization.<br><br>
+                    Look at the goal cards: Revenue is <strong>On Track</strong>, Customer Engagement is <strong>At Risk</strong>, and Brand Awareness is <strong>On Track</strong>.<br><br>
+                    On the right, <strong>Key Events</strong> — actions MES took autonomously. It added a WebPush channel when email dropped, changed segments for better engagement, proposed a time-bound discount, and even introduced <strong>RCS messaging</strong> as a new channel. Each action shows <strong>measurable impact</strong>.<br><br>
+                    This is <strong>continuous optimization</strong>, not launch-and-freeze."
+                </div>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4 text-sm text-amber-800">
+                <strong>💡 Key callout:</strong> Click different snapshot dots to show the "time travel" capability. Switch between Chart and List views. Highlight the event markers on the chart and the self-optimization events in the sidebar.
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800 mt-3">
+                <strong>👆 Action:</strong> Click <strong>"Stop Campaign"</strong> to go to the completion view.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 11: CAMPAIGN COMPLETION               -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">11</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Campaign Completion & Results</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/d6414f6b-2ed8-4e62-b840-b428208e9c4f.png" alt="Screen 11: Campaign Completion"/>
+                <div class="screenshot-caption">Screen 11 — Campaign results with goal achievement and MES effectiveness score</div>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/8377636b-9849-44e7-afff-94d6d5d27db2.png" alt="Screen 11: MES Activity Log"/>
+                <div class="screenshot-caption">Screen 11 (scrolled) — Complete MES Activity log showing all autonomous actions with measurable impact</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Campaign results: Revenue 89% Achieved ($1.2M of $1.45M), Customer Engagement Completed (801K users), Brand Awareness On Track (25% Growth). MES Activity timeline showing all autonomous actions taken. Effectiveness score and budget utilization.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "Campaign complete. Let's look at the results:<br><br>
+                    • <strong>Revenue</strong> — 89% achieved, $1.2M of the $1.45M target<br>
+                    • <strong>Customer Engagement</strong> — Completed, 801K users engaged<br>
+                    • <strong>Brand Awareness</strong> — On track at 25% growth<br><br>
+                    And here's the <strong>MES Activity Log</strong> — a complete record of every autonomous action taken during the campaign. Added new channels, personalized content, segment changes, discount offers, emails sent. Each action shows the <strong>measurable impact</strong> — 7% increase in response rate, 12% increase in engagement, 5% increase in click rate.<br><br>
+                    This is the <strong>Measurement phase</strong> in action. Everything is captured in the Campaign Source of Truth and will inform the next campaign. MES gets <strong>smarter with every campaign it runs</strong>."
+                </div>
+            </div>
+            <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 text-sm text-blue-800">
+                <strong>👆 Action:</strong> Click <strong>"Back to Home"</strong> to go to the returning home view.
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SCREEN 12: HOME RETURNING                    -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-blue text-white flex items-center justify-center font-bold text-lg">12</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Returning Home — Portfolio View</h2>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/ce900edf-0d19-425f-a036-c20bdeadae98.png" alt="Screen 12: Returning Home Portfolio View"/>
+                <div class="screenshot-caption">Screen 12 — Portfolio command center with campaign health scores, metrics, and cross-campaign alerts</div>
+            </div>
+            <div class="screenshot-frame">
+                <img src="https://assets.meshmesh.io/tenants/org_01KDY098Y468ZK9Q6DFDZXJBG6/task-assets/fd61ada9-3784-4cf3-8205-f794711c56d6/7ec7f67f-59eb-4502-8957-ab07bf8f9702.png" alt="Screen 12: Home Alerts and Insights"/>
+                <div class="screenshot-caption">Screen 12 (scrolled) — Insight alerts: agent breach, budget exhaustion, and optimization opportunity</div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-green mb-2">🖥 What's on Screen</div>
+                <p class="text-sm text-gray-600 mb-3">Portfolio dashboard: stats row (4 active campaigns, 1 declining), three campaign summary cards with metrics (revenue, engagement, awareness, budget, MES score). Insight alerts including high-risk agent breach, budget exhaustion warning, and underspent high-performance segment opportunity.</p>
+
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2 mt-4">🎤 Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-blue">
+                    "And finally, when Sam returns to the MES homepage, it's transformed into a <strong>portfolio command center</strong>.<br><br>
+                    He can see all his active campaigns at a glance, each with a <strong>MES Score</strong> — think of it like a health score. NTO AMER Fall Campaign is at 85% and trending up. The Music Festival 2025 Campaign is at 81% but declining — needs attention.<br><br>
+                    Below that, <strong>cross-campaign alerts</strong>:<br>
+                    • A <strong>high-risk recommender agent safety breach</strong> — needs immediate review<br>
+                    • A <strong>budget exhaustion warning</strong> — the AMER Fall campaign will exhaust budget by Feb 15, five days early<br>
+                    • An <strong>opportunity alert</strong> — there's an underspent high-performance segment. Reallocating $45K could yield an additional $180K in AI-influenced revenue<br><br>
+                    This is the <strong>complete MES vision</strong>. From campaign creation in minutes, to autonomous optimization, to a portfolio-level command center."
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CLOSING                                      -->
+        <!-- ============================================ -->
+        <div class="mb-12">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-10 h-10 rounded-full bg-sf-green text-white flex items-center justify-center font-bold text-lg">✓</div>
+                <h2 class="text-2xl font-bold text-sf-dark">Closing — Wrap Up</h2>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 mb-4">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-blue mb-2">🎤 Closing Talk Track</div>
+                <div class="bg-gray-50 rounded-lg p-5 text-gray-700 leading-relaxed italic border-l-4 border-sf-green">
+                    "Let me bring it all together.<br><br>
+                    What you just saw is the Marketing Expert System — an <strong>end-to-end agentic marketing platform</strong> that takes marketers from process architects to strategic directors.<br><br>
+                    <strong>Campaign creation in minutes, not weeks</strong> — with natural language goal definition and AI-recommended thresholds.<br><br>
+                    <strong>Adaptive multi-channel orchestration</strong> — with AI-managed channel routing that previews SMS, Push, WhatsApp, and In-App strategies before launch, then optimizes in real-time.<br><br>
+                    <strong>Continuous optimization, not launch-and-freeze</strong> — with autonomous channel switching, segment changes, and content personalization.<br><br>
+                    <strong>Tiered autonomy with guardrails</strong> — fully autonomous for low-risk decisions, human approval for high-impact changes.<br><br>
+                    <strong>A Campaign Source of Truth</strong> — that gets smarter with every campaign, capturing regional channel performance, engagement windows, and segment intelligence.<br><br>
+                    And all of this is built on Salesforce's existing primitives — Marketing Cloud, Data Cloud, Agentforce — not a bolt-on product. It's the future of marketing, and it's here."
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-purple mb-3">📊 Key Stats to Drop (from market research)</div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-purple-50 rounded-lg p-4 text-center">
+                        <div class="text-3xl font-bold text-sf-purple">94%</div>
+                        <div class="text-sm text-gray-600 mt-1">of marketers report AI productivity gains</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4 text-center">
+                        <div class="text-3xl font-bold text-sf-purple">51%</div>
+                        <div class="text-sm text-gray-600 mt-1">prioritize agentic solutions for lead management</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4 text-center">
+                        <div class="text-3xl font-bold text-sf-purple">#1</div>
+                        <div class="text-sm text-gray-600 mt-1">Campaign creation voted top priority by MC CAB</div>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-4 text-center">
+                        <div class="text-3xl font-bold text-sf-purple">$35B+</div>
+                        <div class="text-sm text-gray-600 mt-1">TAM expansion, fastest growth in SF portfolio</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Roadmap mention -->
+        <div class="mb-12">
+            <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6">
+                <div class="text-xs font-semibold uppercase tracking-wider text-sf-dark mb-3">🗓 Roadmap Reference (if asked)</div>
+                <div class="space-y-3 text-sm">
+                    <div class="flex gap-3">
+                        <div class="bg-green-100 text-green-800 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap">Shipped</div>
+                        <div><strong>Release 262</strong> — Foundation</div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-blue-100 text-blue-800 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap">Jun 2026</div>
+                        <div><strong>Connections 2026</strong> — CAB pilot launch</div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-blue-100 text-blue-800 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap">Jul 2026</div>
+                        <div><strong>Release 264</strong> — Personalized Paths Beta + AgentScript</div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-amber-100 text-amber-800 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap">Oct 2026</div>
+                        <div><strong>Release 266</strong> — Offers + Loyalty + Command Center integration</div>
+                    </div>
+                    <div class="flex gap-3">
+                        <div class="bg-purple-100 text-purple-800 rounded-full px-3 py-1 text-xs font-semibold whitespace-nowrap">DF 2026</div>
+                        <div><strong>Dreamforce 2026</strong> — Broader availability target</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="bg-sf-dark text-white py-6 px-8 text-center text-sm text-blue-200">
+        Marketing Expert System — Demo Talk Track • Confidential • Updated May 2026
+    </div>
+
+</body>
+</html>
